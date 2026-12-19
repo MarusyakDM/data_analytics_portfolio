@@ -99,7 +99,7 @@ Python, NumPy, Pandas, scikit-learn, Matplotlib, Jupyter.
 ```text
 09_gt_compressor_predict/
 ├── README.md                          # этот файл
-├── gt_generate_history1.ipynb         # основной ноутбук (все ячейки)
+├── gt_compressor_predict.ipynb         # основной ноутбук (все ячейки)
 └── images/                            # графики для README
     ├── eta_simulation.png
     ├── repair_probability.png
@@ -122,4 +122,4 @@ pip install numpy pandas scikit-learn matplotlib
    - ячейка 7 — прогноз вероятности ремонта;
    - ячейка 8 — важность признаков;
    - ячейка 9 — экономический эффект;
-   - ячейка 10 — выводы.
+   - ячейка 10 - выводы.
