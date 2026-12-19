@@ -99,16 +99,18 @@
 - **Метрики:** classification_report, ROC-AUC, MAE
 
 ## Структура проекта
+
 ```text
-09_gr_compressor_predict/
-├── README.md                          # этот файл
-├── gt_generate_history1.ipynb         # основной ноутбук (все ячейки)
-└── images/                            # графики для README
+09_gt_compressor_predict/
+├── README.md                   # описание проекта, результаты, как запустить
+├── gt_generate_history1.ipynb  # основной ноутбук: симуляция, модель, экономика
+└── images/                     # графики для README
     ├── eta_simulation.png
     ├── repair_probability.png
     ├── feature_importance.png
     └── strategy_comparison.png
 ```
+
 ## Как запустить
 
 1. Установить зависимости:
