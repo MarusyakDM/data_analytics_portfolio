@@ -99,7 +99,7 @@
 - **Метрики:** classification_report, ROC-AUC, MAE
 
 ## Структура проекта
-09_python_predictive_maintenance/
+09_gr_compressor_predict/
 ├── README.md                          # этот файл
 ├── gt_generate_history1.ipynb         # основной ноутбук (все ячейки)
 └── images/                            # графики для README
@@ -111,10 +111,9 @@
 
 1. Установить зависимости:
    ```bash
-   pip install numpy pandas scikit-learn matplotlib
+   pip install numpy, pandas, scikit-learn, matplotlib
    Открыть gt_compressor_predict.ipynb в Jupyter.
 Запустить ячейки сверху вниз:
-
     Ячейки 1–3: генерация данных и визуализация
     Ячейка 4: линейная регрессия на одном цикле (оценка скорости деградации)
     Ячейка 5: подготовка признаков и целевой переменной
