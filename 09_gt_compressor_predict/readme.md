@@ -112,7 +112,7 @@ Python, NumPy, Pandas, scikit-learn, Matplotlib, Jupyter.
 pip install numpy pandas scikit-learn matplotlib
 ```
 
-2. Открыть `gt_generate_history1.ipynb` в Jupyter и выполнить ячейки сверху вниз:
+2. Открыть `gt_compressor_predicts.ipynb` в Jupyter и выполнить ячейки сверху вниз:
    - ячейки 1–3 — генерация данных и визуализация;
    - ячейка 4 — линейная регрессия на одном цикле (темп деградации);
    - ячейка 5 — признаки и целевая переменная;
