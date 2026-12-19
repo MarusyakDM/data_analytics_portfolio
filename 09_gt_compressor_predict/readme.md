@@ -96,15 +96,13 @@ Python, NumPy, Pandas, scikit-learn, Matplotlib, Jupyter.
 
 ## Структура проекта
 
-```text
-09_gt_compressor_predict/
-├── README.md                          # этот файл
-├── gt_compressor_predict.ipynb         # основной ноутбук (все ячейки)
-└── images/                            # графики для README
-    ├── eta_simulation.png
-    ├── repair_probability.png
-    └── feature_importance.png
-```
+    09_gt_compressor_predict/
+    ├── README.md                          # описание проекта и результатов
+    ├── gt_compressor_predict.ipynb        # основной ноутбук (все ячейки)
+    └── images/                            # графики для README
+        ├── eta_simulation.png
+        ├── repair_probability.png
+        └── feature_importance.png
 
 ## Как запустить
 
